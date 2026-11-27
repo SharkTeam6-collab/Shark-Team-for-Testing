@@ -1,0 +1,46 @@
+SWAG LABS QA PORTFOLIO
+
+Extract the entire ZIP, then open index.html or double-click START.cmd.
+No installation is needed for the website. Keep the folders together.
+Optional local preview: run node serve.mjs and open http://127.0.0.1:4173.
+
+TEAM
+Yasmeen: Group Leader / Checkout
+Mohamed Atef: Team Member / Menu
+Baraa: Team Member / Cart
+Toqa: Team Member / Product Details
+Nada: Team Member / Login
+Nahed: Team Member / Home Page
+Names, roles and assignments were confirmed by the project owner.
+Photos and contact details were extracted from the six supplied PDFs.
+
+ORIGINAL MATERIALS
+Testing workbooks and project documents are linked in their original formats.
+PDF files open in a PDF viewer. XLSX/ODS/DOCX files open or download for use in Excel, LibreOffice or Word. Original formatting and screenshots are unchanged.
+The Automation entry includes a direct GitHub repository link.
+
+PRESENTATION
+Select Present project. Use Next/Previous, arrow keys or Page Up/Page Down.
+Escape or Exit presentation returns to browsing. Longer sections can scroll.
+Pause motion and operating-system reduced-motion preferences are supported.
+
+VERIFIED DATA
+888 test case source rows across 14 workbooks and 31 sheets.
+39 bug report entries across 10 documents; these are not 39 confirmed unique defects.
+38 project documents, plus six team profile PDFs.
+Repeated reports and source inconsistencies are retained and flagged.
+Missing phase dates, completion statuses and automation coverage are Not Specified.
+Source execution results were not independently rerun.
+
+PACKAGE
+index.html, team.html, styles.css and app.js are the working website source.
+data.js and data.json hold the extracted dataset.
+documents/ contains the unmodified archive documents.
+originals/ contains the upload ZIP, team PDFs and previous website source.
+manifest.json records archive paths and SHA-256 hashes.
+upload-manifest.json records hashes of the original uploads.
+verification.json contains data and local-file checks.
+
+The site is local only and has not been published. The package includes personal photos, contact details and IDs inside original PDFs. Public publication requires permission. The website does not use analytics, remote fonts or remote images. External GitHub, LinkedIn and email links open only when selected.
+
+Original website source was retrieved from the repository linked by the presentation PDF. Its escaping, dialog, navigation and reduced-motion patterns were reused. Legacy unsupported statistics were replaced with source-derived data.

@@ -1,0 +1,192 @@
+[
+  {
+    "path": "documents/00-test casess.ods",
+    "original": "Project graduate ( depi)/Test cases /test casess.ods",
+    "sha256": "17367dd38f7f9170c3074e497545dd95199b8ce29062bda0cbc32a06d7b562bc"
+  },
+  {
+    "path": "documents/01-Static_Testing(menu&logout).pdf",
+    "original": "Project graduate ( depi)/Static Testing Swag lab/Static_Testing(menu&logout).pdf",
+    "sha256": "2aba7184dc8a0307927f1da30395a749a0d94d0197cb1fc5421370da3362f657"
+  },
+  {
+    "path": "documents/02-presentation project Depi.pdf",
+    "original": "Project graduate ( depi)/Presentation swag lab (depi)/presentation project Depi.pdf",
+    "sha256": "3a808be60e62eafa863a370c4b354b33da7534769217e060a0b60f9db8be4e5b"
+  },
+  {
+    "path": "documents/03-Static Testing for Cart Field 2.pdf",
+    "original": "Project graduate ( depi)/Static Testing Swag lab/Static Testing for Cart Field 2.pdf",
+    "sha256": "445acdd8f5fe069e0d07087ccae9ea77050d0136f782bd28a801fb4493790fa0"
+  },
+  {
+    "path": "documents/04-Requirements(Menu&Logout) swag labs.pdf",
+    "original": "Project graduate ( depi)/User Story swag labs/Requirements(Menu&Logout) swag labs.pdf",
+    "sha256": "051a3d8a1ff6c256cd7d538757c1e330cbdc413eacd4c99b1f2adfa78fcacb9a"
+  },
+  {
+    "path": "documents/05-Checkout Swag Labs(1).pdf",
+    "original": "Project graduate ( depi)/User Story swag labs/Checkout Swag Labs(1).pdf",
+    "sha256": "5b0f6ebfcdc7ac58db6f086c276a638d63d692c1dd4652840e270d05a349b1a0"
+  },
+  {
+    "path": "documents/06-Swag Labs - QR Code Scanner.xlsx",
+    "original": "Project graduate ( depi)/Mobile app/app test case/Swag Labs - QR Code Scanner.xlsx",
+    "sha256": "80e8d32a0d3af0ce8427f2324bb1a47d9ba41a90e0a860961efd2d970b093d96"
+  },
+  {
+    "path": "documents/07-login test cases1 1_١٢٠٥١٨.xlsx",
+    "original": "Project graduate ( depi)/Test cases /login test cases1 1_١٢٠٥١٨.xlsx",
+    "sha256": "047918b05809997389008edf5f29812c5ad64cb4ab4702847cb4cbcdfc557101"
+  },
+  {
+    "path": "documents/08-Checkout  Static Testing(1).pdf",
+    "original": "Project graduate ( depi)/Static Testing Swag lab/Checkout  Static Testing(1).pdf",
+    "sha256": "fc1bb4c7699eeae9c78f3063d273b6a5681a4600626ccabe66fedf8ab4791d44"
+  },
+  {
+    "path": "documents/09-test_for_menu.xlsx",
+    "original": "Project graduate ( depi)/Test cases /test_for_menu.xlsx",
+    "sha256": "a2a85fd5bf306e8dc2c2c3cf763f0852a505fab0b310494696bd0eac46afab06"
+  },
+  {
+    "path": "documents/10-Swag_Labs_Mobile_Login_TCs.xlsx",
+    "original": "Project graduate ( depi)/Mobile app/app test case/Swag_Labs_Mobile_Login_TCs.xlsx",
+    "sha256": "2dd734277f3071d9aad02b7369b96256335f92a4a58c389c4bb9ca6764dc90b3"
+  },
+  {
+    "path": "documents/11-SauceDemo_HomePage_sprint_2_edited.pdf",
+    "original": "Project graduate ( depi)/User Story swag labs/SauceDemo_HomePage_sprint_2_edited.pdf",
+    "sha256": "8897f3a4a0fe4f26610af7bb0b503e987ec19dc38135460afb6fa47b78799013"
+  },
+  {
+    "path": "documents/12-Drawing_Test_Cases.xlsx",
+    "original": "Project graduate ( depi)/Mobile app/app test case/Drawing_Test_Cases.xlsx",
+    "sha256": "cd1ebff5eae6e24fd349b364f4e4b54fcfdbc8499c585ee7e13c698a9f8c8566"
+  },
+  {
+    "path": "documents/13-Product_Details_Swag_Labs (1).pdf",
+    "original": "Project graduate ( depi)/User Story swag labs/Product_Details_Swag_Labs (1).pdf",
+    "sha256": "7027a978784cf15aa7c3dddb2176aff59f98d29d703bfc2652e7ef471fe34d65"
+  },
+  {
+    "path": "documents/14-Cart_Test_Cases_SauceDemo_Formatted.xlsx",
+    "original": "Project graduate ( depi)/Test cases /Cart_Test_Cases_SauceDemo_Formatted.xlsx",
+    "sha256": "81c5ec5fcc9af73d97aa588504962a8ce52e07b9be8db4f5d8e68a39979a5f33"
+  },
+  {
+    "path": "documents/15-Cart_Bug_Report_same_context.pdf",
+    "original": "Project graduate ( depi)/Bug Reports /Cart_Bug_Report_same_context.pdf",
+    "sha256": "19a1444274c530d42e5b791203665963ae2a19a1f6e4889f89e270a5a1bc3908"
+  },
+  {
+    "path": "documents/16-static testing(login page)-1.pdf",
+    "original": "Project graduate ( depi)/Static Testing Swag lab/static testing(login page)-1.pdf",
+    "sha256": "e813e68a6712f3fbad202a2fa3de4d4c1df49da58ab3755c2ef1a1d0e5e077f4"
+  },
+  {
+    "path": "documents/17-WebView_Test_Cases.xlsx",
+    "original": "Project graduate ( depi)/Mobile app/app test case/WebView_Test_Cases.xlsx",
+    "sha256": "13ea73a2b54090f2128df830df5f5c6783bdeb615eec2cc38d2fb50601678ac9"
+  },
+  {
+    "path": "documents/18-swag_labs_geo_location_test_cases.xlsx",
+    "original": "Project graduate ( depi)/Mobile app/app test case/swag_labs_geo_location_test_cases.xlsx",
+    "sha256": "87d86493c18b0c19c7c0a2a7c550f1485e14f8c77007e1fd0c2004631637e408"
+  },
+  {
+    "path": "documents/19-requirement (login page)-1.pdf",
+    "original": "Project graduate ( depi)/User Story swag labs/requirement (login page)-1.pdf",
+    "sha256": "f31e5c50daa0170350fa05729a18b93a3095fe2ad962d5124e9a561ae9be2a9d"
+  },
+  {
+    "path": "documents/20-Checkout_Step_One_Bug_Report_Styling.docx",
+    "original": "Project graduate ( depi)/Mobile app/app bug report/Checkout_Step_One_Bug_Report_Styling.docx",
+    "sha256": "226e162da1fbb55e3894cd1e686739a5af996e6b74e300908d12dbdc02dc8f5b"
+  },
+  {
+    "path": "documents/21-SauceDemo_HomePage_static_testing_v2 .pdf",
+    "original": "Project graduate ( depi)/Static Testing Swag lab/SauceDemo_HomePage_static_testing_v2 .pdf",
+    "sha256": "2c6782c12bda29c5c4e733f5ecdb6366c26077e78b0c5616a4bec17a0953f8d2"
+  },
+  {
+    "path": "documents/22-WebView_Bug_Report_Styling.docx",
+    "original": "Project graduate ( depi)/Mobile app/app bug report/WebView_Bug_Report_Styling.docx",
+    "sha256": "fdff4804627227939bc57e68b574fd62a319fe4552ae0ecdbdb7040a3290fa18"
+  },
+  {
+    "path": "documents/23-SauceDemo_HomePage_Component_Integration_v14_Updated(2).xlsx",
+    "original": "Project graduate ( depi)/Test cases /SauceDemo_HomePage_Component_Integration_v14_Updated(2).xlsx",
+    "sha256": "0cbd350038188b5aa27da01f30dbd2f2832aa4ab1e9772e51a828e1e27ce9b73"
+  },
+  {
+    "path": "documents/24-bug_rebort.pdf",
+    "original": "Project graduate ( depi)/Bug Reports /bug_rebort.pdf",
+    "sha256": "61ddf908a73f9036ab36d710ca73fd76e92222b16f1b5c58cd7e4396789aac39"
+  },
+  {
+    "path": "documents/25-CheckOut_Payment_Bug_Report_Styling.docx",
+    "original": "Project graduate ( depi)/Mobile app/app bug report/CheckOut_Payment_Bug_Report_Styling.docx",
+    "sha256": "0a666d70224ead3789c4cb2c0c19b9f4e570767d184cf93b79356bf94dba846f"
+  },
+  {
+    "path": "documents/26-Bug_Reports.pdf",
+    "original": "Project graduate ( depi)/Bug Reports /Bug_Reports.pdf",
+    "sha256": "ddeb796eca595ac7985209c9db96e2039958d3fc9a2b1170adc793153a201073"
+  },
+  {
+    "path": "documents/27-Home_Page_TCs_TestCases_Final.xlsx",
+    "original": "Project graduate ( depi)/Mobile app/app test case/Home_Page_TCs_TestCases_Final.xlsx",
+    "sha256": "a7f89cec72af61a3070d66b35a0a628202fafdb916b22a2666068630cc9764b5"
+  },
+  {
+    "path": "documents/28-Home_Page_Bug_Report_Styling.docx",
+    "original": "Project graduate ( depi)/Mobile app/app bug report/Home_Page_Bug_Report_Styling.docx",
+    "sha256": "36b5c7f3c138518cb767d6a6cb8d5f9a1f7d37931ffe6b926cbc79cdb3a7d85e"
+  },
+  {
+    "path": "documents/29-Static_Testing_Comments_Product_Details.pdf",
+    "original": "Project graduate ( depi)/Static Testing Swag lab/Static_Testing_Comments_Product_Details.pdf",
+    "sha256": "21a39b4d45801351ebab7969634bd9389fabad0f1a141695d8a35a7b836d6e21"
+  },
+  {
+    "path": "documents/30-bug report (login page)_١٢٠٥١٥.pdf",
+    "original": "Project graduate ( depi)/Bug Reports /bug report (login page)_١٢٠٥١٥.pdf",
+    "sha256": "be377612f9760ac58ea82f6496885d6bda57dcf6b19611d2151c298eb3698cbe"
+  },
+  {
+    "path": "documents/31-Bug report 2.pdf",
+    "original": "Project graduate ( depi)/Bug Reports /Bug report 2.pdf",
+    "sha256": "abc5de57e19a7df9a26efdc7078303454e6f6120702dee0755caaa2e9aa49783"
+  },
+  {
+    "path": "documents/32-Checkout_Payment_TestCases_Final.xlsx",
+    "original": "Project graduate ( depi)/Mobile app/app test case/Checkout_Payment_TestCases_Final.xlsx",
+    "sha256": "147cf7ee00e83bfab2cb03b2ae7c2e807956a5973854b13abfcb5dcf8d257bd4"
+  },
+  {
+    "path": "documents/33-end-to-end.xlsx",
+    "original": "Project graduate ( depi)/Test cases /end-to-end.xlsx",
+    "sha256": "7db798b6eb587473b8d408dc2f00d0774f63ecd151f43d059c31594724bf244f"
+  },
+  {
+    "path": "documents/34-automation.docx",
+    "original": "Project graduate ( depi)/automation/automation.docx",
+    "sha256": "6958fcae2bcc83654c998327232ca83302ce839952868ee28c91dd66523c6f09"
+  },
+  {
+    "path": "documents/35-Checkout_Fields_Test_Cases(1).xlsx",
+    "original": "Project graduate ( depi)/Test cases /Checkout_Fields_Test_Cases(1).xlsx",
+    "sha256": "d2054121865f76a3be287bf85f2cd52413fe5a13e2ee7a3c538bcf2f3918e90b"
+  },
+  {
+    "path": "documents/36-Swag_Labs_Cart_User_Stories_Styled(1).pdf",
+    "original": "Project graduate ( depi)/User Story swag labs/Swag_Labs_Cart_User_Stories_Styled(1).pdf",
+    "sha256": "35fd6f2e0f41699e3902a02a419d4f2ad37e9be149f87dd5df617d87634a88d4"
+  },
+  {
+    "path": "documents/37-Checkout_bug222222222.pdf",
+    "original": "Project graduate ( depi)/Bug Reports /Checkout_bug222222222.pdf",
+    "sha256": "bd46f9cb68835f2df087cb13df1fc2acbeeb3a51da5f195e7a0132969a0a677d"
+  }
+]

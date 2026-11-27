@@ -1,0 +1,11 @@
+VERIFICATION
+
+Data checks: archive documents preserved byte-for-byte, source hashes reconciled, all XLSX test titles matched their recorded sheet/row, totals reconciled, local files returned HTTP 200, and unique internal keys checked. Details are in verification.json.
+
+Browser checks during implementation: desktop 1440x1000, phone 390x844 and tablet 768x1024; report search/filter/reset; empty result state; CSV download; presentation Next/Previous and keyboard navigation; mobile menu; motion pause; browser Back and dialogs. No page-level horizontal overflow was observed at these sizes.
+
+After the user's revision: six team profiles verified, all six photographs loaded, Yasmeen displayed as the only Group Leader, each section assignment matched the instruction, Cart filtering returned its original workbook and 37 source rows, and the Automation entry linked directly to the supplied GitHub repository. No browser console errors observed.
+
+Materials now open their original files rather than redesigned text previews or test-case cards. PDF original viewing and downloads depend on browser support; spreadsheets/documents require a suitable local viewer.
+
+Limits: no Safari, Firefox, screen-reader session or physical-device test. OS reduced-motion rules were implemented but OS preference switching was not emulated. Source testing/automation was not rerun. These checks validate the portfolio and its evidence links, not the correctness of the supplied project results.
